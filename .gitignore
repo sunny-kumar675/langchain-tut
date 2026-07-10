@@ -1,0 +1,127 @@
+# ==========================
+# Python
+# ==========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Distribution / packaging
+build/
+dist/
+downloads/
+.eggs/
+*.egg-info/
+*.egg
+pip-wheel-metadata/
+
+# ==========================
+# Virtual Environments
+# ==========================
+.venv/
+venv/
+env/
+ENV/
+.python-version
+
+# ==========================
+# Environment Variables
+# ==========================
+.env
+.env.*
+!.env.example
+
+# ==========================
+# Logs
+# ==========================
+*.log
+logs/
+
+# ==========================
+# Testing
+# ==========================
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+.cache/
+
+# ==========================
+# Type Checkers
+# ==========================
+.mypy_cache/
+.pyre/
+.pytype/
+.ruff_cache/
+
+# ==========================
+# Jupyter
+# ==========================
+.ipynb_checkpoints/
+
+# ==========================
+# IDEs
+# ==========================
+.vscode/
+.idea/
+*.iml
+
+# ==========================
+# OS Files
+# ==========================
+.DS_Store
+Thumbs.db
+
+# ==========================
+# Build Artifacts
+# ==========================
+*.spec
+
+# ==========================
+# LangChain / LLM
+# ==========================
+chroma/
+.chromadb/
+persist/
+vectorstore/
+vectorstores/
+faiss_index/
+*.faiss
+*.pkl
+
+# SQLite databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Model cache
+models/
+cache/
+.huggingface/
+transformers_cache/
+
+# ==========================
+# Secrets
+# ==========================
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+
+# API credentials
+secrets.json
+credentials.json
+service_account.json
+
+# ==========================
+# Misc
+# ==========================
+tmp/
+temp/
+*.tmp
+*.bak
+*.swp
